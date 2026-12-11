@@ -10,7 +10,7 @@ To run the code locally:-
 However, if you wish to view it remotely followed are the direct URL to access it as per the task completed: <br>
 A1 Task Deployed Link --> https://flexboxcard.vercel.app/ <br>
 A2 Task Deployed Link --> https://stickynavbar-ochre.vercel.app/ <br>
-A4 Task Deployed Link --> https:// animationtransitions.vercel.app/ <br>
+A4 Task Deployed Link --> https://animationtransitions.vercel.app/ <br>
 A5 Task Deployed Link --> https://cssgridselectors.vercel.app/ <br>
 
 
