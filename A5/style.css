@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 65% 35%;
+    column-gap: 1rem;
+}
+
+.img {
+    height: 300px;
+    background-color: lightseagreen;
+    border-radius: 1rem;
+}
+
+.thumbnail-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 1rem;
+}
+
+.thumbnail {
+    height: 80px;
+    width: 80px;
+    border-radius: 10px;
+}
+
+#thumbnail-1 {
+    background-color: red;
+}
+
+#thumbnail-2 {
+    background-color: green;
+}
+
+#thumbnail-3 {
+    background-color: blue;
+}
+
+#thumbnail-4 {
+    background-color: yellow;
+}
+
+#thumbnail-5 {
+    background-color: pink;
+}
+
+h4,
+p {
+    color: gray;
+}
+
+p {
+    margin-block: 1rem;
+}
+
+.label-container,
+.btn-div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+label {
+    padding: 10px 12px;
+    background-color: #e0e0e0;
+    color: #111;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn-div {
+    margin-top: 1.5rem;
+}
+
+button {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.secondary {
+    background-color: #e0e0e0;
+    color: #111;
+}
+
+.primary {
+    background-color: #111;
+    color: #e0e0e0;
+}
+
+.primary:hover {
+    animation: animatePrimary 1.5s ease-in-out;
+}
+
+
+@keyframes animatePrimary {
+    to {
+        background-color: #e0e0e0;
+        color: #111;
+    }
+}
+
+input[type="radio"],
+.info {
+    display: none;
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+
+#overview:checked+.overview-div,
+#details:checked+.details-div,
+#reviews:checked+.reviews-div {
+    display: inline-block;
+    color: gray;
+}
+
+.info {
+    padding: 10px 12px;
+    background-color: #e0e0e0;
+    color: #111;
+}
